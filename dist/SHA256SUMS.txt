@@ -1,3 +1,3 @@
 b9605353264e8469c3fc43d2a331ed8b0f0b5fef5609eed6b6356524628c2659  dist/ebookreader-entry-default-unsigned.hap
-023ee291623e97a21636c3ff25beaea034f3d9f8de343296e03f8bad12a8ca0b  dist/ebookreader-project-source-and-hap.zip
+965ab011df7a2930fec30f420fcc213e3d35f29516a0ba33c418826984c0410b  dist/ebookreader-project-source-and-hap.zip
 b9605353264e8469c3fc43d2a331ed8b0f0b5fef5609eed6b6356524628c2659  entry/build/default/outputs/default/entry-default-unsigned.hap

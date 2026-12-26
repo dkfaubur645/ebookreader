@@ -1,5 +1,7 @@
 # みゃー姉 — 本地电子书阅读器
 
+> **真机验证状态（2026-12-26）：** 已在 HarmonyOS 手机上验证，当前已实现功能未发现明显 bug。GitHub 仓库：https://github.com/satsuki-nozomu/ebookreader · Release：https://github.com/satsuki-nozomu/ebookreader/releases/tag/v1.4.0
+
 > 当前版本：**v1.4.0（versionCode 1000400）**，已于 2026-12-26 根据用户反馈修复后完成 clean build（`BUILD SUCCESSFUL in 34 s 123 ms`，0 ArkTS error）并通过 HAP verify **32/32**。第 1 节为 1.4.0 最终数据；v1.3.0 及更早段落为历史归档。详见 [BUILD_REPORT.md](<docs/BUILD_REPORT.md>)、[VERIFICATION.md](<docs/VERIFICATION.md>)、[RELEASE_NOTES.md](<RELEASE_NOTES.md>)。
 
 基于 **HarmonyOS NEXT / Stage 模型 / ArkTS / ArkUI** 的本地电子书阅读器。工程名 `ebookreader`，模块名 `entry`，包名保持 `com.example.ebookreader`，应用显示名（桌面、应用内标题、`app_name`、`app.json5` 与 `module.json5` 的 label 引用）为 **みゃー姉**。
