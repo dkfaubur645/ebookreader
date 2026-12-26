@@ -1,0 +1,160 @@
+{
+  "original_path": "D:\\work\\ebookreader\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap",
+  "original_size": 2855736,
+  "original_sha256": "b9605353264e8469c3fc43d2a331ed8b0f0b5fef5609eed6b6356524628c2659",
+  "final_path": "D:\\work\\ebookreader\\dist\\ebookreader-entry-default-unsigned.hap",
+  "final_size": 2855736,
+  "final_sha256": "b9605353264e8469c3fc43d2a331ed8b0f0b5fef5609eed6b6356524628c2659",
+  "entry_count": 14,
+  "entries": [
+    "module.json",
+    "resources.index",
+    "resources/base/media/app_icon.png",
+    "resources/base/media/startIcon.png",
+    "resources/base/profile/main_pages.json",
+    "resources/rawfile/gb18030_2_to_unicode.bin",
+    "resources/rawfile/gb18030_ranges.json",
+    "resources/rawfile/gbk_to_unicode.bin",
+    "resources/rawfile/manual_shizhi_zhibei.epub",
+    "resources/rawfile/unicode_to_gb18030_2.bin",
+    "resources/rawfile/unicode_to_gbk.bin",
+    "ets/modules.abc",
+    "pack.info",
+    "pkgContextInfo.json"
+  ],
+  "icon_sha256_in_hap": "5e5b9d15fce13759e3b360d1aff8dfc84937acffe4022b5456df05c4d3d6f8f5",
+  "icon_size_in_hap": [
+    512,
+    512
+  ],
+  "hap_icon_vs_source_downsample_mean_abs_diff": 0.8648,
+  "rawfile_entries": [
+    "resources/rawfile/gb18030_2_to_unicode.bin",
+    "resources/rawfile/gb18030_ranges.json",
+    "resources/rawfile/gbk_to_unicode.bin",
+    "resources/rawfile/manual_shizhi_zhibei.epub",
+    "resources/rawfile/unicode_to_gb18030_2.bin",
+    "resources/rawfile/unicode_to_gbk.bin"
+  ],
+  "manifest_app": {
+    "bundleName": "com.example.ebookreader",
+    "label": "$string:app_name",
+    "icon": "$media:app_icon",
+    "versionName": "1.4.0",
+    "versionCode": 1000400,
+    "minAPIVersion": 50000012,
+    "targetAPIVersion": 60001021,
+    "compileSdkVersion": "6.0.1.112",
+    "debug": false,
+    "buildMode": "release"
+  },
+  "manifest_module": {
+    "name": "entry",
+    "mainElement": "EntryAbility",
+    "abilities": [
+      {
+        "exported": true,
+        "iconId": 16777217,
+        "orientation": "auto_rotation",
+        "startWindowIconId": 16777222,
+        "icon": "$media:app_icon",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackgroundId": 16777221,
+        "description": "$string:EntryAbility_desc",
+        "label": "$string:app_name",
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ],
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "descriptionId": 16777218,
+        "labelId": 16777216,
+        "startWindowBackground": "$color:start_window_background",
+        "name": "EntryAbility"
+      }
+    ],
+    "requestPermissions": []
+  },
+  "signature_status": "unsigned",
+  "source_icon_sha256": "8396b6e7a5c930e687d17a3e7675e156239f674599085fd5d51160ba83fc109c",
+  "icon_report": {
+    "source": {
+      "path": "source/icon-attachment.jpg",
+      "format": "JPEG",
+      "mode": "RGB",
+      "size": [
+        608,
+        608
+      ],
+      "bytes": 24532,
+      "sha256": "b364aa87b37e446b2d13cb33499fbfc99362789ba81a04b81e61a1d81e9e1430"
+    },
+    "processing": "RGBA conversion; Lanczos proportional resize; source is already square, so no crop; no stretch; saved as PNG",
+    "target": "entry/src/main/resources/base/media/app_icon.png",
+    "target_size": [
+      1024,
+      1024
+    ],
+    "target_format": "PNG",
+    "target_mode": "RGBA",
+    "target_bytes": 568521,
+    "target_sha256": "8396b6e7a5c930e687d17a3e7675e156239f674599085fd5d51160ba83fc109c",
+    "copies": [
+      "entry/src/main/resources/base/media/app_icon.png",
+      "AppScope/resources/base/media/app_icon.png",
+      "entry/src/main/resources/base/media/startIcon.png"
+    ]
+  },
+  "pages": [
+    "pages/Index",
+    "pages/Reader",
+    "pages/Search",
+    "pages/Settings",
+    "pages/ReadingStats",
+    "pages/ConversionCenter",
+    "pages/SplitDocument"
+  ],
+  "checks": {
+    "original_equals_final": true,
+    "final_nonempty": true,
+    "zip_integrity": true,
+    "has_abc": true,
+    "has_icon_in_hap": true,
+    "hap_icon_is_square_png": true,
+    "hap_icon_derived_from_attachment_source": true,
+    "source_app_icon_is_1024_square": true,
+    "start_icon_is_source_1024_png": true,
+    "has_encoding_tables": true,
+    "has_manual_epub_rawfile": true,
+    "manual_epub_matches_source_and_report": true,
+    "bundle_name": true,
+    "version_is_1_4_0": true,
+    "module_name": true,
+    "app_label_ref": true,
+    "app_icon_ref": true,
+    "ability_label_ref": true,
+    "ability_icon_ref": true,
+    "min_api_12": true,
+    "target_api_at_least_12": true,
+    "release_not_debug": true,
+    "no_permissions": true,
+    "compiled_name_present": true,
+    "compiled_app_name_key_present": true,
+    "no_signature_entries": true,
+    "source_app_identity": true,
+    "source_app_name": true,
+    "source_entry_app_name": true,
+    "source_module_identity": true,
+    "icon_source_hash_matches_prompt": true,
+    "all_required_pages_registered": true
+  },
+  "passed": true,
+  "passed_count": 32,
+  "check_count": 32
+}

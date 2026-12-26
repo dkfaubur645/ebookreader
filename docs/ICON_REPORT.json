@@ -1,0 +1,28 @@
+{
+  "source": {
+    "path": "source/icon-attachment.jpg",
+    "format": "JPEG",
+    "mode": "RGB",
+    "size": [
+      608,
+      608
+    ],
+    "bytes": 24532,
+    "sha256": "b364aa87b37e446b2d13cb33499fbfc99362789ba81a04b81e61a1d81e9e1430"
+  },
+  "processing": "RGBA conversion; Lanczos proportional resize; source is already square, so no crop; no stretch; saved as PNG",
+  "target": "entry/src/main/resources/base/media/app_icon.png",
+  "target_size": [
+    1024,
+    1024
+  ],
+  "target_format": "PNG",
+  "target_mode": "RGBA",
+  "target_bytes": 568521,
+  "target_sha256": "8396b6e7a5c930e687d17a3e7675e156239f674599085fd5d51160ba83fc109c",
+  "copies": [
+    "entry/src/main/resources/base/media/app_icon.png",
+    "AppScope/resources/base/media/app_icon.png",
+    "entry/src/main/resources/base/media/startIcon.png"
+  ]
+}

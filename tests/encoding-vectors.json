@@ -1,0 +1,154 @@
+{
+  "vectors": [
+    {
+      "text": "Hello, world! 123\nSecond line",
+      "encoding": "utf-8",
+      "bytes": "48656c6c6f2c20776f726c6421203132330a5365636f6e64206c696e65"
+    },
+    {
+      "text": "Hello, world! 123\nSecond line",
+      "encoding": "gbk",
+      "bytes": "48656c6c6f2c20776f726c6421203132330a5365636f6e64206c696e65"
+    },
+    {
+      "text": "Hello, world! 123\nSecond line",
+      "encoding": "gb18030",
+      "bytes": "48656c6c6f2c20776f726c6421203132330a5365636f6e64206c696e65"
+    },
+    {
+      "text": "Hello, world! 123\nSecond line",
+      "encoding": "utf-16le",
+      "bytes": "480065006c006c006f002c00200077006f0072006c006400210020003100320033000a005300650063006f006e00640020006c0069006e006500"
+    },
+    {
+      "text": "Hello, world! 123\nSecond line",
+      "encoding": "utf-16be",
+      "bytes": "00480065006c006c006f002c00200077006f0072006c006400210020003100320033000a005300650063006f006e00640020006c0069006e0065"
+    },
+    {
+      "text": "汉字测试：你好，世界。ABCDEFG",
+      "encoding": "utf-8",
+      "bytes": "e6b189e5ad97e6b58be8af95efbc9ae4bda0e5a5bdefbc8ce4b896e7958ce3808241424344454647"
+    },
+    {
+      "text": "汉字测试：你好，世界。ABCDEFG",
+      "encoding": "gbk",
+      "bytes": "babad7d6b2e2cad4a3bac4e3bac3a3accac0bde7a1a341424344454647"
+    },
+    {
+      "text": "汉字测试：你好，世界。ABCDEFG",
+      "encoding": "gb18030",
+      "bytes": "babad7d6b2e2cad4a3bac4e3bac3a3accac0bde7a1a341424344454647"
+    },
+    {
+      "text": "汉字测试：你好，世界。ABCDEFG",
+      "encoding": "utf-16le",
+      "bytes": "496c575b4b6dd58b1aff604f7d590cff164e4c7502304100420043004400450046004700"
+    },
+    {
+      "text": "汉字测试：你好，世界。ABCDEFG",
+      "encoding": "utf-16be",
+      "bytes": "6c495b576d4b8bd5ff1a4f60597dff0c4e16754c30020041004200430044004500460047"
+    },
+    {
+      "text": "日本語のテスト、カタカナ、ひらがな",
+      "encoding": "utf-8",
+      "bytes": "e697a5e69cace8aa9ee381aee38386e382b9e38388e38081e382abe382bfe382abe3838ae38081e381b2e38289e3818ce381aa"
+    },
+    {
+      "text": "日本語のテスト、カタカナ、ひらがな",
+      "encoding": "gbk",
+      "bytes": "c8d5b1bed55aa4cea5c6a5b9a5c8a1a2a5aba5bfa5aba5caa1a2a4d2a4e9a4aca4ca"
+    },
+    {
+      "text": "日本語のテスト、カタカナ、ひらがな",
+      "encoding": "gb18030",
+      "bytes": "c8d5b1bed55aa4cea5c6a5b9a5c8a1a2a5aba5bfa5aba5caa1a2a4d2a4e9a4aca4ca"
+    },
+    {
+      "text": "日本語のテスト、カタカナ、ひらがな",
+      "encoding": "utf-16le",
+      "bytes": "e5652c679e8a6e30c630b930c8300130ab30bf30ab30ca300130723089304c306a30"
+    },
+    {
+      "text": "日本語のテスト、カタカナ、ひらがな",
+      "encoding": "utf-16be",
+      "bytes": "65e5672c8a9e306e30c630b930c8300130ab30bf30ab30ca300130723089304c306a"
+    },
+    {
+      "text": "CJK ext 㐀 ䷿ ǹ",
+      "encoding": "utf-8",
+      "bytes": "434a4b2065787420e3908020e4b7bf20c7b9"
+    },
+    {
+      "text": "CJK ext 㐀 ䷿ ǹ",
+      "encoding": "gb18030",
+      "bytes": "434a4b20657874208139ee392082358f3220a8bf"
+    },
+    {
+      "text": "CJK ext 㐀 ䷿ ǹ",
+      "encoding": "utf-16le",
+      "bytes": "43004a004b002000650078007400200000342000ff4d2000f901"
+    },
+    {
+      "text": "CJK ext 㐀 ䷿ ǹ",
+      "encoding": "utf-16be",
+      "bytes": "0043004a004b00200065007800740020340000204dff002001f9"
+    },
+    {
+      "text": "Emoji 😀🚀 and rare 𠀀",
+      "encoding": "utf-8",
+      "bytes": "456d6f6a6920f09f9880f09f9a8020616e64207261726520f0a08080"
+    },
+    {
+      "text": "Emoji 😀🚀 and rare 𠀀",
+      "encoding": "gb18030",
+      "bytes": "456d6f6a69209439fc3695308b3420616e6420726172652095328236"
+    },
+    {
+      "text": "Emoji 😀🚀 and rare 𠀀",
+      "encoding": "utf-16le",
+      "bytes": "45006d006f006a00690020003dd800de3dd880de200061006e00640020007200610072006500200040d800dc"
+    },
+    {
+      "text": "Emoji 😀🚀 and rare 𠀀",
+      "encoding": "utf-16be",
+      "bytes": "0045006d006f006a00690020d83dde00d83dde8000200061006e0064002000720061007200650020d840dc00"
+    },
+    {
+      "text": "混合 mixed 中文 😀 𠀀 㐀 € — “引号”",
+      "encoding": "utf-8",
+      "bytes": "e6b7b7e59088206d6978656420e4b8ade6968720f09f988020f0a0808020e3908020e282ac20e2809420e2809ce5bc95e58fb7e2809d"
+    },
+    {
+      "text": "混合 mixed 中文 😀 𠀀 㐀 € — “引号”",
+      "encoding": "gb18030",
+      "bytes": "bbecbacf206d6978656420d6d0cec4209439fc362095328236208139ee3920a2e320a1aa20a1b0d2fdbac5a1b1"
+    },
+    {
+      "text": "混合 mixed 中文 😀 𠀀 㐀 € — “引号”",
+      "encoding": "utf-16le",
+      "bytes": "f76d085420006d00690078006500640020002d4e876520003dd800de200040d800dc200000342000ac202000142020001c20155ff7531d20"
+    },
+    {
+      "text": "混合 mixed 中文 😀 𠀀 㐀 € — “引号”",
+      "encoding": "utf-16be",
+      "bytes": "6df754080020006d006900780065006400204e2d65870020d83dde000020d840dc0000203400002020ac002020140020201c5f1553f7201d"
+    },
+    {
+      "text": "€",
+      "encoding": "gbk",
+      "bytes": "80"
+    },
+    {
+      "text": "€",
+      "encoding": "gb18030",
+      "bytes": "a2e3"
+    }
+  ],
+  "gbkPolicy": {
+    "replace": "413f423f438044",
+    "skip": "4142438044",
+    "error": "ERROR"
+  }
+}

@@ -1,0 +1,16 @@
+.idea/
+.hvigor/
+.toolchain/
+oh_modules/
+node_modules/
+entry/oh_modules/
+entry/build/
+build/
+dist/*.zip
+tools/download-page.html
+tools/download-main.js
+tools/__pycache__/
+*.log
+
+# End-of-line checkpoint: keep the final build evidence linked from README
+!docs/final-build.log

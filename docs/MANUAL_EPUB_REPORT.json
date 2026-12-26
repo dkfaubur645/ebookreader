@@ -1,0 +1,48 @@
+{
+  "output": "D:\\work\\ebookreader\\entry\\src\\main\\resources\\rawfile\\manual_shizhi_zhibei.epub",
+  "size": 309413,
+  "sha256": "5bfa98e96a9d31e8a0d65595c6e25e905442a1882a219e3672febf574219b1ea",
+  "entry_count": 18,
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "开始之前"
+    },
+    {
+      "id": "ch02",
+      "title": "阅读与导航"
+    },
+    {
+      "id": "ch03",
+      "title": "注音、弹注与批注"
+    },
+    {
+      "id": "ch04",
+      "title": "图片、长按与查看"
+    },
+    {
+      "id": "ch05",
+      "title": "转 TXT 与选项说明"
+    },
+    {
+      "id": "ch06",
+      "title": "按节点拆分与选项说明"
+    },
+    {
+      "id": "ch07",
+      "title": "格式支持、数据管理与限制"
+    },
+    {
+      "id": "ch08",
+      "title": "文件夹分组与导出书本"
+    },
+    {
+      "id": "ch09",
+      "title": "更新日志"
+    }
+  ],
+  "cover_jpeg_size": 81829,
+  "icon_demo_png_size": 217924,
+  "manual_version": "1.4.0",
+  "generated_by": "tools/make_manual_epub.py"
+}

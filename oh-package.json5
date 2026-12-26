@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "ebookreader",
+  "version": "1.0.0",
+  "description": "みゃー姉 — 本地电子书阅读器",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

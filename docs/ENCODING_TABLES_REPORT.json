@@ -1,0 +1,36 @@
+{
+  "gbk_encodable_bmp": 21919,
+  "gbk_decodable_codes": 21919,
+  "gb18030_2byte_encodable_bmp": 23940,
+  "gb18030_four_byte_ranges": 207,
+  "files": {
+    "unicode_to_gbk.bin": 131072,
+    "gbk_to_unicode.bin": 131072,
+    "unicode_to_gb18030_2.bin": 131072,
+    "gb18030_2_to_unicode.bin": 131072,
+    "gb18030_ranges.json": 7659
+  },
+  "spot_checks": {
+    "gbk_han": {
+      "char": "汉",
+      "hex": "baba"
+    },
+    "gb18030_emoji": {
+      "char": "😀",
+      "hex": "9439fc36"
+    },
+    "gb18030_2byte_extra": {
+      "char": "ḿ",
+      "hex": "8135f437"
+    },
+    "gbk_euro": {
+      "char": "€",
+      "hex": "80",
+      "note": "CP936 single-byte alias added explicitly"
+    },
+    "gb18030_euro": {
+      "char": "€",
+      "hex": "a2e3"
+    }
+  }
+}
