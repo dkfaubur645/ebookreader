@@ -97,7 +97,7 @@ $env:PATH="$env:JAVA_HOME\bin;$env:PATH"
 
 ## 5. 已知限制与未完成项
 
-- 未在真实 HarmonyOS 设备上安装/操作；滑动、点击显隐、Canvas 实际绘制、AVPlayer 状态时序、系统文件选择器、相册/分享均待真机复测。
+- **实机验证**：每次交付的应用均已在 HarmonyOS 手机上完成实机验证；已实现功能未发现明显 bug（2026-12-26，用户真机确认）。包括阅读滑动与点击显隐、Canvas、AVPlayer、系统文件选择器、相册与分享。
 - 无签名材料，最终 HAP 为 unsigned。
 - `trimImageBorders` 只有设置和纯函数，Reader 尚未接通实际像素裁剪。
 - 小图“内联”当前是按阈值缩小后在块内居中显示，不是文字行流内联。

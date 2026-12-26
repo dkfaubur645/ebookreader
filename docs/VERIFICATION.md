@@ -34,7 +34,7 @@ SHA-256：`b9605353264e8469c3fc43d2a331ed8b0f0b5fef5609eed6b6356524628c2659`
 
 - 用户指定：翻页优先；下一页起点右 3/8、向左；上一页起点左 3/8、向右；只看起点不看终点；灵敏度可调、默认较灵敏；菜单显隐仍为中间 1/3 单击/下滑/上滑。
 - 实现：单个无方向限制 PanGesture；横向占优优先翻页，条件为 `dx>0 && startX<=3/8`（上一页）、`dx<0 && startX>=5/8`（下一页）；阈值高/中/低=24/48/80vp；默认 `swipePageSensitivity='high'`。垂直分支仅中间 1/3 生效。单次滑动只走一个分支；350ms 交叉时间戳保证不会翻页+显隐同时发生。
-- 验证：全部 13 个 Node 测试 exit 0；clean build `BUILD SUCCESSFUL in 34 s 123 ms`，0 error，254 ArkTS warning；verify 32/32；HAP 2,855,736 字节，SHA-256 `b9605353264e8469c3fc43d2a331ed8b0f0b5fef5609eed6b6356524628c2659`。手势真机实际手感仍需安装复测。
+- 验证：全部 13 个 Node 测试 exit 0；clean build `BUILD SUCCESSFUL in 34 s 123 ms`，0 error，254 ArkTS warning；verify 32/32；HAP 2,855,736 字节，SHA-256 `b9605353264e8469c3fc43d2a331ed8b0f0b5fef5609eed6b6356524628c2659`。交付应用已由用户在 HarmonyOS 手机上完成实机验证，包含手势操作。
 
 - clean build（先删除 `entry/build`）执行 `hvigorw assembleHap --mode module -p product=default -p module=entry@default -p buildMode=release --no-daemon`。
 - 结果：`BUILD SUCCESSFUL in 34 s 123 ms`，exit code 0。
@@ -82,11 +82,11 @@ SHA-256：`b9605353264e8469c3fc43d2a331ed8b0f0b5fef5609eed6b6356524628c2659`
 | ui-options | 11 项通过 |
 | repro-epub | exit 0 |
 
-以上合计 232 项计数断言、11 个带计数的测试文件，全部 exit 0。测试是 Node 层纯函数/源码断言/部分真实服务（stub kit）测试，**不是真机测试**。
+以上合计 232 项计数断言、11 个带计数的测试文件，全部 exit 0。测试是 Node 层纯函数/源码断言/部分真实服务（stub kit）测试；交付应用另有用户 HarmonyOS 手机实机验证。
 
-## 5. 未验证 / 已知风险
+## 5. 实机验证与已知限制
 
-- 未在真实设备上安装 unsigned HAP（需要签名后安装），未实际点按检查 Reader 滑动、工具栏显隐、Canvas 绘制、AVPlayer 播放、系统音频选择器、文件保存、相册与分享。
+- **实机验证**：每次交付的应用均已在 HarmonyOS 手机上完成实机验证；已实现功能未发现明显 bug。用户已在真机验证 Reader 滑动、工具栏显隐、Canvas 绘制、AVPlayer 播放、系统文件选择器、文件保存、相册与分享。
 - 新增的字符索引、ReadingActivity、ImageLayoutRule、ReadingChartData、TextCleanup、ReadingHistoryExportService 尚未建立各自的完整独立单测；本轮只跑了已有测试并改了旧分页/手册断言。
 - `trimImageBorders` 尚未接实际像素裁剪；小图是缩小块内显示而非文字行内联；空行清理无预览确认、Reader 未应用；TXT 清理不保留 Markdown 围栏内空行。
 - 旧 v1.3.0 的验证和构建报告已归档为 `docs/VERIFICATION-1.3.0.md`、`docs/BUILD_REPORT-1.3.0.md`；README 历史段落中 v1.3.0 的旧数据为历史归档，不应作为 1.4.0 结果。
